@@ -42,10 +42,13 @@ Figure 2. GreenBuildings Use Cases
 
 Table 2. Use Case categories
 
+Table 2. Use Case categories
+
 | **Area** | **Description** |
 | --- | --- |
-| Identity and Subscription Service |  |
-| Users and Roles | A task (use case) can only be carried out by a GreenBuildings user if he or she owns a role with the necessary permissions. Roles are managed by the GreenBuildings administrator. |
+| Identity and Subscription Service | Manages the lifecycle of users, including onboarding, role assignment, and account deactivation. Manages user login, authorization, and access control using secure protocols like OAuth2 or OpenID Connect. Defines and enforces roles and permissions for users and groups across the system. Tracks subscription plans, processes payments, and monitors usage metrics for invoicing. |
+| Enterprise Management | Enables enterprises to configure building-level details, manage users, and customize settings. Manages the lifecycle of buildings' users, including on-boarding, role assignment, and account deactivation.|
+| Emission Management | Manages the allocation of resources like energy, space, and equipment across buildings. Tracks and improves energy usage to meet sustainability goals and reduce costs. Provides insights through customizable reports and ensures compliance with auditing standards. |
 
 ### 3.1.2 Business information model
 
