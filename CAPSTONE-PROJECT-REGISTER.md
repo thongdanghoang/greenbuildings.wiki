@@ -26,25 +26,36 @@ Class: SE Duration time: From 01/2025 to 04/2025
 - English: GreenBuilding - Green Building Waste Measurement and Management System
 - Vietnamese: GreenBuilding - Hệ thống đo lường và quản lý chất thải tòa nhà xanh
 - Abbreviation: GreenBuilding
-- Problem Statement: Buildings are among the largest consumers of energy worldwide, with heating, ventilation, and air conditioning (HVAC) systems accounting for a significant portion. Inefficient systems and lack of real-time monitoring lead to excessive energy usage, increased operational costs, and environmental impact. Many existing solutions do not provide actionable insights to optimize energy consumption effectively, especially in smaller commercial or residential buildings.
+- Problem Statement: Enterprises in Vietnam face increasing pressure to comply with global and local regulations regarding greenhouse gas (GHG) emissions. Conducting accurate and standardized GHG inventories is critical for achieving sustainability goals and obtaining certifications such as ISO 14064 and GHG Protocol. However, the current manual or semi-digital processes for GHG inventory management are often inefficient, error-prone, and lack transparency. Moreover, the complexity of managing emissions data across multiple buildings within an organization further exacerbates these challenges. As a result, businesses struggle with:
+  * Accurately identifying and quantifying emissions sources.
+  * Meeting international reporting standards and certification requirements.
+  * Setting and tracking emission reduction targets.
+  * Managing operational data effectively across multiple buildings.
+
+  Without a reliable, streamlined, and standardized solution, businesses risk non-compliance, higher operational costs, and reputational damage.
 
 ## **3.2 Context:**
 
-The GreenBuilding project addresses the growing demand for sustainable building practices and energy efficiency. Advances in IoT, smart systems, and web technologies enable innovative approaches to monitor and optimize building energy use. By integrating real-time data collection and user-friendly interfaces, we can empower building managers and occupants to make informed decisions, reduce energy waste, and contribute to environmental sustainability.
+Greenhouse gas inventories are a critical step for businesses to monitor, manage, and reduce their environmental impact. International standards such as ISO 14064 and GHG Protocol set the framework for enterprises to design, develop, manage, and report their emissions. The process involves assessing emissions from various sources, including fuel, electricity, and other operational activities. Additionally, businesses must establish organizational boundaries, calculate emissions, and define reduction targets.
 
-## **3.3 Our solution*:***
+In Vietnam, the urgency to adopt sustainable practices has grown as enterprises seek to align with global trends and comply with environmental regulations. However, many businesses lack access to digital tools that facilitate seamless GHG inventory management. The absence of such tools creates inefficiencies, complicates compliance, and increases the burden of data management and reporting.
 
-GreenBuilding is a comprehensive platform designed to optimize the energy efficiency of building heating and cooling systems. It empowers users with the tools and insights needed to reduce energy consumption, improve system performance, and achieve sustainability goals. By focusing on data-driven strategies and actionable recommendations, GreenBuilding enables smarter energy management tailored to the unique needs of each building.
+## **3.3 Our solution:**
 
-- **Key Features of GreenBuilding include:**
-- Determine the building’s heating and cooling loads.
-- Use current loads to calculate the proper capacity for equipment.
-- Consider the interactions among all system components.
-- Consider replacing old inefficient equipment with new high-efficiency equipment.
-- Evaluate alternative strategies for meeting heating and cooling loads.
-- Establish a regular maintenance program for all heating and cooling equipment.
+GreenBuilding is a comprehensive, digital greenhouse gas inventory management solution tailored to the needs of enterprises in Vietnam. Our software empowers businesses to digitize their GHG inventory process, ensuring transparency, accuracy, and alignment with international standards.
 
-GreenBuilding combines these features into a single, user-friendly platform that adapts to the specific needs of each building. It not only improves energy efficiency but also extends equipment lifespan, reduces environmental impact, and aligns with long-term sustainability goals.
+**Key Features of GreenBuilding include:**
+- Digital Data Collection
+- Emissions Calculation
+- Emission Reporting
+- Emission Reduction Planning
+- User-Friendly Interface
+
+Benefits:
+* **Efficiency**: Reduces time and effort in managing GHG inventories.
+* **Accuracy**: Ensures compliance with international standards and reduces errors.
+* **Transparency**: Provides clear documentation and traceability for all emissions data.
+* **Scalability**: Supports businesses with one or multiple buildings, accommodating their growth.
 
 ## **3.4 Actors:**
 
