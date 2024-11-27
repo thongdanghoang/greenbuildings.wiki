@@ -170,11 +170,9 @@ The mobile app focuses on real-time updates, simplified interactions, and quick 
 
 ### ***Applications:***
 
-- Identity Provider: centralized authentication and authorization using OIDC
-- Subscription Management: Handle plans for enterprise subscriptions (e.g., free trial, premium), manage payment workflows and track billing history, enforce feature access based on subscription tiers. Subscription logic is independent of other business domains and requires a dedicated service for scalability and integration with payment gateways.
-- Enterprise Management: manage building-related data and configurations. Focused solely on backend functionality for managing enterprise-related data.
+- Identity and Subscription Service (ISS): centralized authentication and authorization using OIDC and handle plans for enterprise subscriptions (e.g., free trial, premium), manage payment workflows and track billing history, enforce feature access based on subscription tiers.
+- Enterprise Management: manage building-related data and configurations. Focused solely on backend functionality for managing enterprise-related data. Generate reports for GHG inventories, emissions data, and reduction targets, provide report formats aligned with certification requirements, allow exporting data for submission to regulatory bodies.
 - Emission Management: Perform calculations for GHG emissions based on operational data, provide APIs to calculate emissions in compliance with standards (e.g., ISO 14064, GHG Protocol), maintain formulas and coefficients for emissions calculations. Modular design enables updates to calculation logic without affecting other modules.
-- Reporting and Export: Generate reports for GHG inventories, emissions data, and reduction targets, provide report formats aligned with certification requirements, allow exporting data for submission to regulatory bodies.Isolated report generation ensures scalability and flexibility in report formats.
 - Notification Service: Send notifications for submission deadlines, anomalies, or account-related events, support email and SMS integrations for enterprises. Decouples communication logic, enabling easy integration with third-party messaging services.
 
 
