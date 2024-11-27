@@ -18,6 +18,8 @@ Công nghệ hỗ trợ đắc lực cho doanh nghiệp trong kiểm kê khí nh
 
 (3) Tính toán lượng phát thải cho từng nguồn (nhiên liệu, điện, mua sắm...);
 
-(4) Xác định mục tiêu giảm phát thải; (5) Báo cáo kết quả, đề ra mục tiêu giảm phát thải.
+(4) Xác định mục tiêu giảm phát thải; 
+
+(5) Báo cáo kết quả, đề ra mục tiêu giảm phát thải.
 
 “Trước bối cảnh đó, FPT IS hiện là một trong các đơn vị đầu tiên cung cấp giải pháp kiểm kê khí thải tại Việt Nam - VertZéro. Giải pháp số hóa toàn diện quy trình thu thập dữ liệu môi trường, tính toán, quản lý, tạo báo cáo khí thải, đáp ứng các khung tiêu chuẩn toàn cầu về báo cáo phát thải, loại bỏ khí nhà kính như ISO 14064, GHG Protocol và các tiêu chuẩn khác”, ông Tuân chia sẻ.
