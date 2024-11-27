@@ -1,41 +1,34 @@
+
 # Architecture Design Document
 
 # 1. Introduction and objectives
 
 ## 1.1. Tasks and goals
 
-TODO
+GreenBuilding is a comprehensive, digital greenhouse gas inventory management solution tailored to the needs of enterprises in Vietnam. Our software empowers businesses to digitize their GHG inventory process, ensuring transparency, accuracy, and alignment with international standards.
 
 - Responsive web client that automatically adapts to the available screen or window size
 - Supported languages: English, Vietnamese
 
 ## 1.2. Quality goals
-
-TODO
-
-- The system copes with the expected system load according to the quantity structure:
-    - ? parallel users
-    - ? named users
-    - ? bookings a year
-    - ? reservations per year
 - The response times for **service calls are usually less than 0.5 seconds**
-- The solution is modular and can be scaled horizontally
+- The solution is modular and can be **scaled horizontally**
 
 **GreenBuildings** will have many users who use the system frequently. Therefore
 
-- the application should load fast (less than 2 seconds).
+- the application should load fast (**less than 2 seconds**).
 - occasional users should understand the application easily.
 
 ## 1.3. Stakeholders
 
 Table 1. **GreenBuildings** stakeholders
-
 | **Stakeholder** | **Stakeholder type** | **Expectations** |
 | --- | --- | --- |
-| Implementation team |  | Timely deliveries of service interfaces and their specification. Support with integration problems. |
-| Enterprise | User category  |  |
-| Customer | User category  |  |
-| … |  |  |
+| Development Team |  | Timely deliveries of service interfaces and their specification. Support with integration problems. |
+| Enterprise Customers | User category  | Use the solution for operations, resource management, and compliance reporting. Manage user roles, permissions, and configuration settings. Verify compliance, validate reports, and ensure data integrity. |
+| End Customers | Indirect Stakeholders | May indirectly benefit from the solution's efficiency, such as tenants or customers of the enterprises. |
+| Partners and Vendors | | Providers of complementary services, such as building maintenance or utilities, who may integrate with your solution. |
+| Investors and Stakeholders | | Interested in the financial performance and market penetration of the solution. |
 
 # 3. Solution boundaries and context
 
@@ -51,7 +44,7 @@ Table 2. Use Case categories
 
 | **Area** | **Description** |
 | --- | --- |
-| Identity Provider |  |
+| Identity and Subscription Service |  |
 | Users and Roles | A task (use case) can only be carried out by a GreenBuildings user if he or she owns a role with the necessary permissions. Roles are managed by the GreenBuildings administrator. |
 
 ### 3.1.2 Business information model
