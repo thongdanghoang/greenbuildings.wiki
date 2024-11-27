@@ -1,17 +1,3 @@
-### **Projects**
-
-[](https://github.com/users/thongdanghoang/projects/5/views/1)
-
-**Repositories**
-
-[https://github.com/thongdanghoang/sep490](https://github.com/thongdanghoang/sep490)
-
-**Learning spaces**
-
-‣ 
-
----
-
 Class: SE Duration time: From 01/2025 to 04/2025
 
 (*) Profession: <Software Engineer> Specialty: <ES>□ <IS> □ <JS> 🗹
