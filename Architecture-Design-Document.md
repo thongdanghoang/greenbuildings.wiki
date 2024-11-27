@@ -494,8 +494,8 @@ protocol. | GreenBuildings does NOT respond to the request or redirect the userâ
 # 11. Technical Risks and technical debts
 
 Table 11. The technical risks
-
 | Possible problem | Probability of occurrence | Countermeasures |
+|--|--|--|
 | Performance problems of the service components | High | Regular performance reviews. Use of caches. Horizontal scaling of components. |
 | Performance problems on the database  | High | Regular performance reviews. Optimization of SQL statements. Use of caches. Use of table partitioning. |
 
