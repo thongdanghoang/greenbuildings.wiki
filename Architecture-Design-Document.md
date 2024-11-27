@@ -496,8 +496,7 @@ protocol. | GreenBuildings does NOT respond to the request or redirect the userâ
 Table 11. The technical risks
 
 | Possible problem 
- | Probability of occurrence | Countermeasures |
-| --- | --- | --- |
+| Probability of occurrence | Countermeasures |
 | Performance problems of the service components | High | Regular performance reviews.
 Use of caches.
 Horizontal scaling of components. |
