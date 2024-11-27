@@ -95,7 +95,7 @@ The GreenBuildings backend is based on a Service oriented architecture. This mea
 
 - Business logic is implemented through several business services that focus on a specific business domain and are loosely coupled.
 - The scope of a service component is defined by the business domain it covers.
-- Each service component has its own area within the GreenBuildings database for which it is exclusively responsible. service components communicate with each other by providing and using JSON/rest service interfaces. ~~When a service component needs to work with data that is within the responsibility of another service, it calls that other service through service calls.~~
+- Each service component has its own area within the GreenBuildings database for which it is exclusively responsible. service components communicate with each other by providing and using JSON/rest service interfaces. When a service component needs to work with data that is within the responsibility of another service, it calls that other service through service calls.
 - Services can also be used by external components. The interfaces are formally defined by using OpenApi ([https://www.openapis](https://www.openapis/).org/).
 - All service components must allow multiple instantiation.
 
