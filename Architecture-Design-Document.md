@@ -79,7 +79,8 @@ Table 3. The GreenBuildings user roles.
 
 ## 3.2. Technical context
 
-![Technical context.drawio.png](Architecture%20Design%20Document%20130e3ee978d280d6874fd801726750c8/Technical_context.drawio.png)
+![Technical_context drawio](https://github.com/user-attachments/assets/1789dade-a116-4404-a4d7-f875b74a19e5)
+
 
 Figure 4. GreenBuildings and thirty components.
 
@@ -121,7 +122,7 @@ The **Front end**: Angular web framework,  https://primeng.org/
 
 The **Back end** based on Java framework such as both Quarkus & Spring Boot. This is based on Java and runs on an OpenJDK JVM. For O/R Mapping Hibernate is used.
 
-![Technology stack.drawio.png](Architecture%20Design%20Document%20130e3ee978d280d6874fd801726750c8/Technology_stack.drawio.png)
+![Technology_stack drawio](https://github.com/user-attachments/assets/4fb29876-7e9d-4e2b-8c15-c102877f92d1)
 
 Figure 5. The technologies used in the layers (=Tiers).
 
@@ -129,8 +130,7 @@ Figure 5. The technologies used in the layers (=Tiers).
 
 ## 5.1. The GreenBuildings overall system
 
-![GreenBuildings-Overall-system-1903.drawio.drawio.png](Architecture%20Design%20Document%20130e3ee978d280d6874fd801726750c8/SpotEase-Overall-system-1903.drawio.drawio.png)
-
+![SpotEase-Overall-system-1903 drawio drawio](https://github.com/user-attachments/assets/9e47f477-3146-40af-9559-096294367f06)
 Figure 6. The internal components of GreenBuildings at a glance
 
 The internal components of GreenBuildings at a glance shows the basic structure of the GreenBuildings application: GreenBuildings is a three-tier application with front-end, back-end and database.
@@ -319,9 +319,7 @@ Even in the hybrid model, the following rules remain:
 - The service components are responsible for updating the schema assigned to them.
 - Write operations are carried out exclusively by the responsible component.
     
-    ![Each service component has its own database schema.drawio.png](Architecture%20Design%20Document%20130e3ee978d280d6874fd801726750c8/Each_service_component_has_its_own_database_schema.drawio.png)
-    
-
+![Each_service_component_has_its_own_database_schema drawio](https://github.com/user-attachments/assets/444359e9-859d-49d3-946e-d705cb961410)
 Figure 10. Each service component has its own database schema.
 
 # 6. Runtime view
@@ -414,8 +412,7 @@ Only authenticated and authorized persons have access to GreenBuildings. Authori
 
 The overall process corresponds to an OAUTH2 “Authorization code flow with PKCE".
 
-![image.png](Architecture%20Design%20Document%20130e3ee978d280d6874fd801726750c8/image.png)
-
+![image](https://github.com/user-attachments/assets/ae8fbc03-e1da-4786-bb13-cc7609e28e3b)
 Figure 13. The interactions when a registered user logs in.
 
 ### 8.3.2 Role model
