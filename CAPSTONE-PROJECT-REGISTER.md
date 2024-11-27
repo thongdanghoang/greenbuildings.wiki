@@ -24,8 +24,8 @@ Class: SE Duration time: From 01/2025 to 04/2025
 
 ## **3.1 Capstone Project name**
 
-- English: GreenBuilding - Green Building Waste Measurement and Management System
-- Vietnamese: GreenBuilding - Hệ thống đo lường và quản lý chất thải tòa nhà xanh
+- English: GreenBuilding - Building greenhouse gas inventory management software
+- Vietnamese: GreenBuilding - Xây dựng phần mềm quản lý kiểm kê khí thải nhà kính tòa nhà
 - Abbreviation: GreenBuilding
 - Problem Statement: Enterprises in Vietnam face increasing pressure to comply with global and local regulations regarding greenhouse gas (GHG) emissions. Conducting accurate and standardized GHG inventories is critical for achieving sustainability goals and obtaining certifications such as ISO 14064 and GHG Protocol. However, the current manual or semi-digital processes for GHG inventory management are often inefficient, error-prone, and lack transparency. Moreover, the complexity of managing emissions data across multiple buildings within an organization further exacerbates these challenges. As a result, businesses struggle with:
   * Accurately identifying and quantifying emissions sources.
