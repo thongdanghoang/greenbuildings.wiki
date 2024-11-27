@@ -36,7 +36,7 @@ Table 1. **GreenBuildings** stakeholders
 
 ### 3.1.1 Use Cases
 
-![SEP490-UseCases drawio](https://github.com/user-attachments/assets/758a8ef8-0d47-4433-98f3-9219acd19922)
+![SEP490-UseCases drawio](https://github.com/user-attachments/assets/59a479ed-6804-41e8-8f2b-c7495844b672)
 
 Figure 2. GreenBuildings Use Cases
 
