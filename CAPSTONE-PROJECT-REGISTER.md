@@ -1,8 +1,8 @@
 Class: SE Duration time: From 01/2025 to 04/2025
 
-(*) Profession: <Software Engineer> Specialty: <ES>□ <IS> □ <JS> 🗹
+(*) Profession: <Software Engineer> Specialty: <ES>□ <IS> □ <JS> □
 
-(*) Kinds of person make registers: Lecturer □ Students 🗹
+(*) Kinds of person make registers: Lecturer □ Students □
 
 # **Register information for supervisor**
 
