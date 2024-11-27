@@ -1,3 +1,4 @@
+
 Class: SE Duration time: From 01/2025 to 04/2025
 
 (*) Profession: <Software Engineer> Specialty: <ES>□ <IS> □ <JS> □
@@ -57,55 +58,55 @@ Benefits:
 * **Transparency**: Provides clear documentation and traceability for all emissions data.
 * **Scalability**: Supports businesses with one or multiple buildings, accommodating their growth.
 
+GreenBuilding focuses exclusively on helping enterprises calculate and export GHG inventory results in compliance with global frameworks. Our solution is designed to produce actionable insights and ready-to-submit reports, leaving certification and validation to authorized third-party organizations.
+
+GreenBuilding bridges the gap between sustainability goals and practical implementation, enabling Vietnamese businesses to meet their environmental commitments while streamlining operations.
+
 ## **3.4 Actors:**
 
 Consist of these roles:
 
-1. **Building Owner/Manager**: Responsible for overall building operations, energy management, and cost control.
-2. **Policymaker**: Establishes energy policies and compliance standards, focusing on sustainability goals.
-3. **Service/Product Provider**: Offers technical services, equipment, or maintenance for building systems.
+1. **Enterprise (Building Owners)**: Key users of the software who manage greenhouse gas inventories for their buildings. Create building layouts, define floors, and add equipment information. They input detailed data for emission sources (e.g., electricity, fuel, etc.), review calculated emissions, and generate reports for compliance.
+2. **Administrator**: Oversee the system, manage user accounts and permissions, configure settings, and ensure the platform operates smoothly and securely.
+3. **Auditor**: Access and review submitted data and reports for accuracy and compliance, provide feedback, and verify calculations to support certification processes.
 
 **Web Application**
 
 The web application offers in-depth analytics, reporting, and configuration capabilities, catering to roles requiring detailed management and decision-making.
 
-1. **Building Owner/Manager**:
-- **Energy Usage Dashboard**: View comprehensive metrics for heating, cooling, and lighting systems.
-- **System Configuration**: Manage HVAC schedules, zone controls, and equipment settings.
-- **Reports**: Generate reports on energy usage, cost savings, and compliance.
-- **Alerts**: Monitor notifications for anomalies, maintenance needs, and system failures.
-1. **Policymaker**:
-- **Policy Compliance Tracking**: Ensure alignment with green building standards and energy regulations.
-- **Historical Data Analysis**: Review energy trends and assess long-term impacts of policies.
-- **Benchmarking Tools**: Compare building performance against industry standards.
-1. **Service/Product Provider**:
-- **Maintenance Management**: Plan, track, and execute equipment maintenance schedules.
-- **Diagnostics Dashboard**: Access system diagnostics and troubleshooting insights.
-- **Task Updates**: Log completed tasks and report on equipment performance.
+1. **Enterprise**:
+-   Add and manage multiple buildings.
+-   Define organizational boundaries (scope 1, scope 2, and scope 3 emissions).
+-   Input detailed data for emission sources (e.g., electricity, fuel, etc.).
+-   Create building layouts, define floors, and add equipment information.
+-   Monitor emissions for specific buildings.
+2. **Administrator**:
+-   Manage user accounts.
+-   Configure system settings and permissions.
+-   View overall system performance and usage analytics.
+-   Generate system logs for auditing purposes.
+3. **Auditor**:
+-   Access read-only data for selected buildings.
+-   Verify the accuracy of emission calculations and reports.
+-   Provide feedback on compliance reports.
 
 **Mobile Application**
 
 The mobile app focuses on real-time updates, simplified interactions, and quick actions, ideal for users who need to operate on the go.
 
-1. **Building Owner/Manager**:
-- **Real-Time Monitoring**: Track energy usage, costs, and equipment status on-the-go.
-- **Quick Alerts**: Receive push notifications for urgent system issues or anomalies.
-- **Approval Tools**: Approve maintenance tasks or policy updates remotely.
-1. **Policymaker**:
-- **Key Metrics Overview**: Monitor progress toward policy goals via concise dashboards.
-- **Instant Updates**: Receive alerts about deviations from compliance or sustainability targets.
-1. **Service/Product Provider**:
-- **Task Management**: Update and complete maintenance or repair tasks directly in the app.
-- **Issue Reporting**: Log system faults with photos or descriptions from on-site locations.
-- **Route Optimization**: Plan service routes for technicians more efficiently.
+1. **Enterprise**:
+-   View building-specific emission data.
+-   Submit operational data for predefined emission sources (e.g., fuel, electricity).
+-   Track the progress of emission reduction targets for individual buildings.
+-   Receive notifications for data submission deadlines or anomalies.
+2. **Auditor**:
+-   View reports summarizing emission calculations for specific buildings.
+-   Verify submitted data on-site using the mobile interface.
+-   Add comments or flag issues for follow-up.
 
 ## **3.5. Non-functional requirements:**
 
 **1. Performance and Scalability**
-
-- The system supports up to 500 concurrent users during peak usage.
-- Up to 5,000 named users can be registered in the system.
-- Handles 1 million service requests per year.
 - Service calls should have a ***response time of less than 0.5 seconds*** under normal load.
 - The application should load the main page or dashboard in ***less than 2 seconds*** for infrequent users.
 - The solution must be modular and scalable, allowing ***horizontal scaling*** to accommodate future growth in user base or system load.
@@ -116,37 +117,23 @@ The mobile app focuses on real-time updates, simplified interactions, and quick 
 - Provides tooltips, guidance messages, and visual cues to help new users understand functionalities without extensive training.
 - Maintains consistency across web and mobile applications to avoid user confusion.
 
-**3. Reliability and Availability**
-
-- The system should have an uptime of **99.9%** annually, translating to no more than 8.76 hours of downtime per year.
-- Built-in redundancy to ensure uninterrupted service in case of hardware or software failures.
-- Periodic backups to prevent data loss and ensure recovery within **1 hour** of failure.
-
-**4. Compliance and Security**
-
-- The system complies with **federal administration guidelines** and other applicable data protection regulations (e.g., GDPR, CCPA).
-- All sensitive data ***must be encrypted*** in transit (TLS 1.3 or higher) and at rest (AES-256).
+**3. Compliance and Security**
+- All sensitive data ***must be encrypted*** in transit.
 - Implements multi-factor authentication (***MFA***) for user accounts with **administrative privileges**.
 - Provides role-based access control (***RBAC***) to restrict unauthorized access to sensitive data or features.
 
-**5. Maintainability**
-
-- Designed with a modular architecture to enable easy updates, maintenance, and scalability.
-- Codebase adheres to industry standards and is documented for easier onboarding of new developers.
-- The system should allow feature updates with **zero downtime** or minimal service interruptions.
-
-**6. Monitoring and Logging**
+**4. Monitoring and Logging**
 
 - Includes real-time monitoring for performance metrics, system health, and usage patterns.
 - Detailed logging of user actions, errors, and system events, stored securely for auditing purposes.
 - Alerts and notifications for system issues, such as high load or failed requests, to facilitate proactive issue resolution.
 
-**7. Cross-Platform Compatibility**
+**5. Cross-Platform Compatibility**
 
 - The web application must support all major browsers (Chrome, Firefox, Edge, Safari) in their latest versions.
 - The mobile application must be compatible with Android and iOS.
 
-**8. Extensibility**
+**6. Extensibility**
 
 - Provides APIs for integration with third-party systems or additional services, following ***RESTful*** standards.
 - Allows the addition of new features or modules without requiring significant system rework.
@@ -170,15 +157,12 @@ The mobile app focuses on real-time updates, simplified interactions, and quick 
 ## **Technical Stack**
 
 ### **Backend Technologies:**
-
 - Framework: Spring Boot, Quarkus
 - ORM: Hibernate
 - Primary Database: PostgreSQL
 - Cache Database: Redis
-- Distributed transaction (if any): saga pattern with Temporal and Kafka as message broker
 
 ### **Frontend Technologies:**
-
 - Framework: Angular
 - Mobile Application: Flutter
 
@@ -187,17 +171,12 @@ The mobile app focuses on real-time updates, simplified interactions, and quick 
 ### ***Applications:***
 
 - Identity Provider: centralized authentication and authorization using OIDC
-- Building (Enterprise) Management: manage building-related data and configurations
-- Energy Management:
-    - Analyze and calculate heating and cooling requirements for buildings
-    - Track and manage equipments and maintenance schedules
-    - Recommend energy optimization strategies for buildings
-- Policy and Compliance
-    - Earn certification or other recognitions
-    - Help policymakers define and monitor compliance with energy regulations
-- Notifications: Sends alerts and updates to users
-- Reporting and Analytics: Aggregates and visualizes data for stakeholders
-- Audit and Logging: Logs all system actions for auditing and compliance
+- Subscription Management: Handle plans for enterprise subscriptions (e.g., free trial, premium), manage payment workflows and track billing history, enforce feature access based on subscription tiers. Subscription logic is independent of other business domains and requires a dedicated service for scalability and integration with payment gateways.
+- Enterprise Management: manage building-related data and configurations. Focused solely on backend functionality for managing enterprise-related data.
+- Emission Management: Perform calculations for GHG emissions based on operational data, provide APIs to calculate emissions in compliance with standards (e.g., ISO 14064, GHG Protocol), maintain formulas and coefficients for emissions calculations. Modular design enables updates to calculation logic without affecting other modules.
+- Reporting and Export: Generate reports for GHG inventories, emissions data, and reduction targets, provide report formats aligned with certification requirements, allow exporting data for submission to regulatory bodies.Isolated report generation ensures scalability and flexibility in report formats.
+- Notification Service: Send notifications for submission deadlines, anomalies, or account-related events, support email and SMS integrations for enterprises. Decouples communication logic, enabling easy integration with third-party messaging services.
+
 
 ### **Data Storage:**
 
@@ -209,9 +188,7 @@ The mobile app focuses on real-time updates, simplified interactions, and quick 
 - Microservices Architecture
 - Authorization and Authentication: OIDC
 - API Communication:
-- REST APIs
-- WebSockets
+  - REST APIs
+  - WebSockets
 
 ### **Thirty party services:**
-
--
