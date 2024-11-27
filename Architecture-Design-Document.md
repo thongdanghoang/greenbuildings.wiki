@@ -75,8 +75,6 @@ Table 3. The GreenBuildings user roles.
 | GreenBuildings Administrator | ADMINISTRATOR | Manages GreenBuildings as the person responsible for the application. Has unrestricted access to the system in terms of data, functions and parameterization. **Persons with this role?** |
 | Technical users | TECHNICAL_USER | Technical users are used by third-party systems that need to have access to certain aspects of GreenBuildings. They are used when an activity cannot be attributed to an GreenBuildings user. |
 | Building Owner | OWNER | Responsible for overall building operations, energy management, and cost control. |
-| Policymaker | POLICY_MAKER | Establishes energy policies and compliance standards, focusing on sustainability goals. |
-| Service/Product Provider | SERVICE_PROVIDER | Offers technical services, equipment, or maintenance for building systems. |
 | … |  |  |
 
 ## 3.2. Technical context
@@ -213,29 +211,19 @@ Table 6. Structural elements of Quarkus Business Services
 
 | Element | Annotation | Name | Description |
 | --- | --- | --- | --- |
-| SON/Rest
-Service
-Interfaces | @Path, @Get, etc. | *Resource.java | Implements the interpretation of the JSON calls and the provision of the results. |
-| Service implementation | @ApplicationScoped | *Service.java | Implements the actual business logic. 
-Methods of a service implementation usually represent a transaction bracket. |
-| Data access | … implements PanacheRepository<> | *Repository | Implement a transparent, easy-to-use API for data access to the database. (The “repositories” use Quarkus-Panache, which works analogously to Spring-Data.) |
+| JSON/Rest Service Interfaces | @Path, @Get, etc. | *Resource.java | Implements the interpretation of the JSON calls and the provision of the results. |
+| Service implementation | @ApplicationScoped | *Service.java | Implements the actual business logic. Methods of a service implementation usually represent a transaction bracket. |
+| Data access | … implements PanacheRepository<> | *Repository | Implement a transparent, easy-to-use API for data access to the database. (The “repositories” use Quarkus-Panache) |
 | O/R Entity  | @Entity  | *Entity.java | Object representation of the relational database data. Typically an entity corresponds to a table. An Entity object corresponds to a table row. |
 
 and Spring Boot:
 
 | Element | Annotation | Name | Description |
 | --- | --- | --- | --- |
-| SON/Rest
-Service
-Interfaces | @RestController, @GetMapping, etc.
- | *Controller.java | Implements the interpretation of the JSON calls and the provision of the results. |
-| Service implementation | @Service | *Service.java | Implements the actual business logic. 
-Methods of a service implementation usually represent a transaction bracket. |
-| Data access | … implements JpaRepository<> | *Repository | Implement a transparent, easy-to-use API for data access to the database. 
-(The “repositories” use Spring JPA Repository) |
-| O/R Entity  | @Entity  | *Entity.java | Object representation of the relational database data. 
-Typically an entity corresponds to a table. 
-An Entity object corresponds to a table row. |
+| JSON/Rest Service Interfaces | @RestController, @GetMapping, etc.| *Controller.java | Implements the interpretation of the JSON calls and the provision of the results. |
+| Service implementation | @Service | *Service.java | Implements the actual business logic. Methods of a service implementation usually represent a transaction bracket. |
+| Data access | … implements JpaRepository<> | *Repository | Implement a transparent, easy-to-use API for data access to the database. (The “repositories” use Spring JPA Repository) |
+| O/R Entity  | @Entity  | *Entity.java | Object representation of the relational database data. Typically an entity corresponds to a table. An Entity object corresponds to a table row. |
 
 ### Technologies
 
@@ -245,7 +233,6 @@ Table 7. The aspects covered by the Quark framework and its extensions
 | --- | --- | --- |
 | JSON/Rest Services | quarkus-resteasy, quarkus-resteasy-jackson |  |
 | XML/Rest Services | quarkus-resteasy-jaxb |  |
-| Soap Services | quarkus-cxf |  |
 | Database, SQL |  |  |
 | O/R mapping | quarkus-hibernate-panache, quarkus-hibernate |  |
 | Query | just use JPA Criteria in dynamic | QueryDSL |
@@ -274,14 +261,10 @@ Table 8. The technical responsibility of the service components
 
 | Name | Technical name  | Area of responsibility |
 | --- | --- | --- |
-| Identity provider | identity-provider | authentication/authorization |
-| Enterprise Management |  | • Users, permissions, administrations, configurations, documents.
-• Building Management |
-| Energy Management |  | • Analyze and calculate heating and cooling requirements for buildings
-• Track and manage equipments and maintenance schedules
-• Recommend energy optimization strategies for buildings |
-| Policy and Compliance |  | • Earn certification or other recognitions
-• Help policymakers define and monitor compliance with energy regulations |
+| Identity and Subscription Service (ISS) | iss | centralized authentication and authorization using OIDC and handle plans for enterprise subscriptions (e.g., free trial, premium), manage payment workflows and track billing history, enforce feature access based on subscription tiers. |
+| Enterprise Management | enterprises | manage building-related data and configurations. Focused solely on backend functionality for managing enterprise-related data. Generate reports for GHG inventories, emissions data, and reduction targets, provide report formats aligned with certification requirements, allow exporting data for submission to regulatory bodies. |
+| Emission Management | emissions | Perform calculations for GHG emissions based on operational data, provide APIs to calculate emissions in compliance with standards (e.g., ISO 14064, GHG Protocol), maintain formulas and coefficients for emissions calculations. |
+| Notification Service | notifications | send notifications for submission deadlines, anomalies, or account-related events, support email and SMS integrations for enterprises. Decouples communication logic, enabling easy integration with third-party messaging services |
 
 TODO
 
@@ -488,8 +471,7 @@ Best practices are followed and governamental guidelines are applied.
 | Scenario | Requirement |
 | --- | --- |
 | A user logs in to GreenBuildings.  | The user only has access to data (resource servers) and functionalities that are authorized according to his privileges. |
-| A user wants to access the GreenBuildings GUI via the unsecured HTTP
-protocol. | GreenBuildings does NOT respond to the request or redirect the user’s browser to the HTTPS counterpart of the original URL. |
+| A user wants to access the GreenBuildings GUI via the unsecured HTTP protocol. | GreenBuildings does NOT respond to the request or redirect the user’s browser to the HTTPS counterpart of the original URL. |
 
 # 11. Technical Risks and technical debts
 
