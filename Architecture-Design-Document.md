@@ -41,9 +41,6 @@ Table 1. **GreenBuildings** stakeholders
 Figure 2. GreenBuildings Use Cases
 
 Table 2. Use Case categories
-
-Table 2. Use Case categories
-
 | **Area** | **Description** |
 | --- | --- |
 | Identity and Subscription Service | Manages the lifecycle of users, including onboarding, role assignment, and account deactivation. Manages user login, authorization, and access control using secure protocols like OAuth2 or OpenID Connect. Defines and enforces roles and permissions for users and groups across the system. Tracks subscription plans, processes payments, and monitors usage metrics for invoicing. |
