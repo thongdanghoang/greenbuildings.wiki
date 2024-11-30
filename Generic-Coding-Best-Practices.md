@@ -2122,11 +2122,11 @@ Example with jQuery template
 
 **Bad code / behavior**: 
 
-![image.png](Generic%20Coding%20Best%20Practices%2014bd370f61f080c2b8a7e3b1c4e657ec/image.png)
+![image](https://github.com/user-attachments/assets/d90c2b13-bc82-4d0a-bb0a-6dfd19d0fd17)
 
-![image.png](Generic%20Coding%20Best%20Practices%2014bd370f61f080c2b8a7e3b1c4e657ec/image%201.png)
+![image 1](https://github.com/user-attachments/assets/daea4780-8bac-4768-a184-cdf97b94e0a5)
 
-![image.png](Generic%20Coding%20Best%20Practices%2014bd370f61f080c2b8a7e3b1c4e657ec/image%202.png)
+![image 2](https://github.com/user-attachments/assets/eb426205-7c9a-48cd-83e0-b59faca1142f)
 
 **Description**: 
 
@@ -2144,11 +2144,11 @@ Unlike inherent safety to a particular hazard, a system being "fail-safe" does n
 
 **Good code / behavior**: 
 
-![image.png](Generic%20Coding%20Best%20Practices%2014bd370f61f080c2b8a7e3b1c4e657ec/image%203.png)
+![image 3](https://github.com/user-attachments/assets/7ea4d7c5-4981-4a8f-9172-1ee9f4a6072c)
 
-![image.png](Generic%20Coding%20Best%20Practices%2014bd370f61f080c2b8a7e3b1c4e657ec/image%204.png)
+![image 4](https://github.com/user-attachments/assets/81cd3534-6da6-481f-b583-98fae7369f69)
 
-![image.png](Generic%20Coding%20Best%20Practices%2014bd370f61f080c2b8a7e3b1c4e657ec/image%205.png)
+![image 5](https://github.com/user-attachments/assets/343e2de8-3653-45a0-a4b7-6304af10149b)
 
 **Comment**: 
 
@@ -2166,9 +2166,9 @@ Two of the most common fail-safe operations include "fail-open" and "fail-close"
 
 **Bad code / behavior**: 
 
-![image.png](Generic%20Coding%20Best%20Practices%2014bd370f61f080c2b8a7e3b1c4e657ec/image%206.png)
+![image 6](https://github.com/user-attachments/assets/333e6776-a28f-4596-b2d2-d67a9d821734)
 
-![image.png](Generic%20Coding%20Best%20Practices%2014bd370f61f080c2b8a7e3b1c4e657ec/image%207.png)
+![image 7](https://github.com/user-attachments/assets/792ed58e-7dfc-438d-8d04-5e91e6969209)
 
 ==> Those input are going to store or used in system directly
 
@@ -2187,7 +2187,8 @@ Building a system with lacking of data input checking can lead to those scenario
 
 Following diagram is a good illustration for the system that apply the data input checking properly by aware and put the check into all possible scenario in sequence from front-end/client to back-end/server.
 
-![image.png](Generic%20Coding%20Best%20Practices%2014bd370f61f080c2b8a7e3b1c4e657ec/image%208.png)
+
+![image 8](https://github.com/user-attachments/assets/5a5c13f6-3548-4dda-b609-b0f181a7d583)
 
 There’s one more element that we also need to consider to ensure the robust data input is that at the database level where all column type definition, length, constraint need to be consider and setup correctly based on the specification and consequence is that it required the entity model defined in ORM (if have) need also be define correctly.
 
@@ -2268,11 +2269,11 @@ Defending against Clickjacking with these ways:
 
 **Bad code / behavior**: 
 
-![image.png](Generic%20Coding%20Best%20Practices%2014bd370f61f080c2b8a7e3b1c4e657ec/image%209.png)
+![image 9](https://github.com/user-attachments/assets/d2511b59-0979-40c3-8706-d1aea91b9304)
 
-![image.png](Generic%20Coding%20Best%20Practices%2014bd370f61f080c2b8a7e3b1c4e657ec/image%2010.png)
+![image 10](https://github.com/user-attachments/assets/13f73ef5-6364-443a-8061-9d5963fa7872)
 
-![image.png](Generic%20Coding%20Best%20Practices%2014bd370f61f080c2b8a7e3b1c4e657ec/image%2011.png)
+![image 11](https://github.com/user-attachments/assets/a03d7f4f-9c7b-4817-99e5-9b266268b7bd)
 
 **Good code / behavior**: 
 
