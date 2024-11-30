@@ -1,3 +1,5 @@
+# Architecture Design Document
+
 # 1. Introduction and objectives
 
 ## 1.1. Tasks and goals
@@ -22,18 +24,14 @@ accuracy, and alignment with international standards.
 ## 1.3. Stakeholders
 
 Table 1. **GreenBuildings** stakeholders
-| **Stakeholder** | **Stakeholder type** | **Expectations** |
-| --- | --- | --- |
-| Development Team | | Timely deliveries of service interfaces and their specification. Support with integration
-problems. |
-| Enterprise Customers | User category | Use the solution for operations, resource management, and compliance reporting.
-Manage user roles, permissions, and configuration settings. Verify compliance, validate reports, and ensure data
-integrity. |
-| End Customers | Indirect Stakeholders | May indirectly benefit from the solution's efficiency, such as tenants or
-customers of the enterprises. |
-| Partners and Vendors | | Providers of complementary services, such as building maintenance or utilities, who may
-integrate with your solution. |
-| Investors and Stakeholders | | Interested in the financial performance and market penetration of the solution. |
+
+| **Stakeholder**            | **Stakeholder type**  | **Expectations**                                                                                                                                                                                            |
+|----------------------------|-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Development Team           |                       | Timely deliveries of service interfaces and their specification. Support with integration problems.                                                                                                         |
+| Enterprise Customers       | User category         | Use the solution for operations, resource management, and compliance reporting. Manage user roles, permissions, and configuration settings. Verify compliance, validate reports, and ensure data integrity. |
+| End Customers              | Indirect Stakeholders | May indirectly benefit from the solution's efficiency, such as tenants or customers of the enterprises.                                                                                                     |
+| Partners and Vendors       |                       | Providers of complementary services, such as building maintenance or utilities, who may integrate with your solution.                                                                                       |
+| Investors and Stakeholders |                       | Interested in the financial performance and market penetration of the solution.                                                                                                                             |
 
 # 3. Solution boundaries and context
 
@@ -46,17 +44,12 @@ integrate with your solution. |
 Figure 2. GreenBuildings Use Cases
 
 Table 2. Use Case categories
-| **Area** | **Description** |
-| --- | --- |
-| Identity and Subscription Service | Manages the lifecycle of users, including onboarding, role assignment, and account
-deactivation. Manages user login, authorization, and access control using secure protocols like OAuth2 or OpenID
-Connect. Defines and enforces roles and permissions for users and groups across the system. Tracks subscription plans,
-processes payments, and monitors usage metrics for invoicing. |
-| Enterprise Management | Enables enterprises to configure building-level details, manage users, and customize settings.
-Manages the lifecycle of buildings' users, including on-boarding, role assignment, and account deactivation.|
-| Emission Management | Manages the allocation of resources like energy, space, and equipment across buildings. Tracks
-and improves energy usage to meet sustainability goals and reduce costs. Provides insights through customizable reports
-and ensures compliance with auditing standards. |
+
+| **Area**                          | **Description**                                                                                                                                                                                                                                                                                                                                                                          |
+|-----------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Identity and Subscription Service | Manages the lifecycle of users, including onboarding, role assignment, and account deactivation. Manages user login, authorization, and access control using secure protocols like OAuth2 or OpenID Connect. Defines and enforces roles and permissions for users and groups across the system. Tracks subscription plans, processes payments, and monitors usage metrics for invoicing. |
+| Enterprise Management             | Enables enterprises to configure building-level details, manage users, and customize settings. Manages the lifecycle of buildings' users, including on-boarding, role assignment, and account deactivation.                                                                                                                                                                              |
+| Emission Management               | Manages the allocation of resources like energy, space, and equipment across buildings. Tracks and improves energy usage to meet sustainability goals and reduce costs. Provides insights through customizable reports and ensures compliance with auditing standards.                                                                                                                   |
 
 ### 3.1.2 Business information model
 
