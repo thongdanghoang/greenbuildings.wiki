@@ -1,5 +1,3 @@
-# Generic Coding Best Practices
-
 # Introduction
 
 Best practices are broken down in various categories:
