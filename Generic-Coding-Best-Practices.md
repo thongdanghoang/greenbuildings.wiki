@@ -1439,7 +1439,7 @@ public class EmployeeListModel {
 @Component
 public class EmployeeImportBatch {
  
-    private static final String WS_URL = "http://elca.vn/services";
+    private static final String WS_URL = "http://example.vn/services";
     private static final String WS_USER_NAME = "username";
     private static final String WS_PASSWORD = "password";
      
@@ -1462,7 +1462,7 @@ public class EmployeeImportBatch {
     private static final String WS_SOAP_VERSION = "org.springframework.ws.soap.SoapVersion.SOAP_11";
  
     @Value(value = "#{systemProperties.wsURL}")
-    private String WS_URL = "http://elca.vn/services";
+    private String WS_URL = "http://example.vn/services";
      
     @Value(value = "#{systemProperties.wsUsername}")
     private String WS_USER_NAME = "username";
